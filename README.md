@@ -4,6 +4,7 @@ I am a passionate software developer with a strong focus on **Java** and **Backe
 
 ### 🚀 What I'm currently working on
 - Building a **Java Trading Backtester** (moving average strategy).
+- - **Java Trading Backtester (Live Demo):** [View the live dashboard here!](https://zeitounli.github.io/Java-Trading-Backtester/landing.html)
 - Contributing to open-source projects like `sdkloom`.
 
 ### 🛠️ Tech Stack & Tools
