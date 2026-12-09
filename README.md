@@ -96,7 +96,7 @@ A portion of the proceeds from this project goes to charity. The goal is to make
 ## 📈 GitHub Stats | آمار گیت‌هاب
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zeitounli&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=zeitounli&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeitounli&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165">
 </p>
 
