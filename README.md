@@ -22,15 +22,19 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me | درباره من
 
 I'm a Java backend developer passionate about building robust systems and practical tools. I enjoy working at the intersection of backend engineering, AI, and financial markets — turning complex ideas into clean, testable code.
 
+<p dir="rtl"><sub>من یک توسعه‌دهنده بک‌اند جاوا هستم که عاشق ساخت سیستم‌های پایدار و ابزارهای کاربردی هستم. دوست دارم در نقطه تلاقی مهندسی بک‌اند، هوش مصنوعی و بازارهای مالی کار کنم و ایده‌های پیچیده را به کد تمیز و قابل‌تست تبدیل کنم.</sub></p>
+
 ---
 
-## 🚀 Global Super Trader v36.0
+## 🚀 Global Super Trader v36.0 | گلوبال سوپر تریدر
 
 > **An AI-powered Java trading engine with psychology protection, genetic optimization, and liquidation hunting.**
+
+<p dir="rtl"><sub>یک موتور معاملاتی جاوا مبتنی بر هوش مصنوعی با محافظت روانشناختی، بهینه‌سازی ژنتیکی و شکار لیکوئیدیشن.</sub></p>
 
 <p align="center">
   <a href="https://zeitounli.github.io/Java-Trading-Backtester/landing.html">
@@ -40,14 +44,18 @@ I'm a Java backend developer passionate about building robust systems and practi
 
 Global Super Trader is a from-scratch Java trading engine built to help traders test ideas before risking real capital. It combines classic technical strategies with modern AI-assisted market psychology and risk controls.
 
-### ✨ Core Features
+<p dir="rtl"><sub>گلوبال سوپر تریدر یک موتور معاملاتی جاواست که از صفر ساخته شده تا معامله‌گران ایده‌های خود را پیش از ریسک سرمایه واقعی آزمایش کنند. این موتور استراتژی‌های کلاسیک را با روانشناسی بازار مبتنی بر هوش مصنوعی و کنترل ریسک ترکیب می‌کند.</sub></p>
+
+### ✨ Core Features | ویژگی‌های کلیدی
 - 🧠 **Psychology Protection** — live Fear & Greed Index and an AI Psychology Twin to keep emotions out of trading decisions.
 - 🧬 **Genetic Optimization** — tests thousands of strategy combinations to find robust parameters.
 - ⚡ **Liquidation Hunter** — a simulated Hawkes-process model that studies liquidation cascades and microprice signals.
 - 📊 **Real Market Data** — live BTC price feeds and CoinGecko OHLC charting.
 - 🛡️ **Risk-First Design** — realistic fees, position sizing, stop-loss logic, and transparent simulation.
 
-### 🔗 Explore the Project
+<p dir="rtl"><sub>محافظت روانشناختی، بهینه‌سازی ژنتیکی، شکار لیکوئیدیشن، داده‌های واقعی بازار و طراحی ریسک‌محور.</sub></p>
+
+### 🔗 Explore the Project | کاوش در پروژه
 
 | Resource | Link |
 | --- | --- |
@@ -55,9 +63,11 @@ Global Super Trader is a from-scratch Java trading engine built to help traders 
 | 🌐 **Landing Page** | [Visit Landing Page](https://zeitounli.github.io/Java-Trading-Backtester/landing.html) |
 | 💻 **Source Code** | [View on GitHub](https://github.com/zeitounli/Java-Trading-Backtester) |
 
+<p dir="rtl"><sub>داشبورد زنده، صفحه فرود و کد منبع را از لینک‌های بالا ببینید.</sub></p>
+
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack | پشته فناوری
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
@@ -67,11 +77,15 @@ Global Super Trader is a from-scratch Java trading engine built to help traders 
   <img src="https://img.shields.io/badge/CoinGecko%20API-8DC63F?style=for-the-badge" alt="CoinGecko API">
 </p>
 
+<p dir="rtl"><sub>جاوا، HTML، CSS، جاوااسکریپت و API کوین‌گکو.</sub></p>
+
 ---
 
-## ❤️ Support
+## ❤️ Support | حمایت
 
 A portion of the proceeds from this project goes to charity. The goal is to make financial education and responsible trading tools more accessible to young people.
+
+<p dir="rtl"><sub>بخشی از درآمد این پروژه به امور خیریه اختصاص داده می‌شود. هدف این است که آموزش مالی و ابزارهای معاملاتی مسئولانه برای جوانان قابل‌دسترس‌تر شود.</sub></p>
 
 <p align="center">
   <a href="https://github.com/zeitounli/Java-Trading-Backtester"><b>⭐ Star the project on GitHub</b></a>
@@ -79,7 +93,7 @@ A portion of the proceeds from this project goes to charity. The goal is to make
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Stats | آمار گیت‌هاب
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zeitounli&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" height="165">
@@ -92,11 +106,13 @@ A portion of the proceeds from this project goes to charity. The goal is to make
 
 ---
 
-## 📫 Let's Connect
+## 📫 Let's Connect | ارتباط با من
 
 - **GitHub:** [@zeitounli](https://github.com/zeitounli)
 - **Blog:** [lordholiverse.blogfa.com](https://lordholiverse.blogfa.com/)
 - **Project:** [Global Super Trader v36.0](https://github.com/zeitounli/Java-Trading-Backtester)
+
+<p dir="rtl"><sub>از طریق گیت‌هاب، وبلاگ یا مخزن پروژه با من در ارتباط باشید.</sub></p>
 
 <p align="center">
   <i>"The best way to predict the future is to invent it." — Alan Kay</i>
