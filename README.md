@@ -1,50 +1,59 @@
-<h1 align="center">Hi, I'm Moniraddin Zeitounli 👋</h1>
+<h1 align="center">Hi there, I'm Zeitounli 👋</h1>
 
 <p align="center">
-  <b>Java Backend Developer</b> · Building robust systems & practical tools for real-world problems
+  <b>Java Backend Developer</b> · AI-Powered Trading Tools · Open Source Builder
 </p>
 
 <p align="center">
-  <sub>سازنده ابزارهای بک‌اند و معاملاتی با Java · علاقه‌مند به هوش مصنوعی و بازارهای مالی</sub>
+  <sub>سازنده ابزارهای بک‌اند و معاملاتی با Java · علاقه‌مند به هوش مصنوعی، بازارهای مالی و متن‌باز</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/zeitounli"><img src="https://img.shields.io/badge/GitHub-zeitounli-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://github.com/zeitounli"><img src="https://img.shields.io/badge/GitHub-zeitounli-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://lordholiverse.blogfa.com/"><img src="https://img.shields.io/badge/Blog-lordholiverse-0ea5e9?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog"></a>
-  <a href="https://zeitounli.github.io/Java-Trading-Backtester/landing.html"><img src="https://img.shields.io/badge/Live%20Demo-Trading%20Backtester-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"></a>
+  <a href="https://zeitounli.github.io/Java-Trading-Backtester/landing.html"><img src="https://img.shields.io/badge/Live%20Demo-Global%20Super%20Trader-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"></a>
 </p>
 
 <p align="center">
-  📍 Gonbadkavoos, Iran · ☕ Java · 🧠 AI & Market Psychology
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/AI-Powered-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" alt="AI">
+  <img src="https://img.shields.io/badge/Crypto-Bitcoin-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Crypto">
 </p>
 
 ---
 
-## 🚀 Featured Project
+## 👨‍💻 About Me
 
-### [Java Trading Backtester](https://github.com/zeitounli/Java-Trading-Backtester)
+I'm a Java backend developer passionate about building robust systems and practical tools. I enjoy working at the intersection of backend engineering, AI, and financial markets — turning complex ideas into clean, testable code.
+
+---
+
+## 🚀 Global Super Trader v36.0
+
+> **An AI-powered Java trading engine with psychology protection, genetic optimization, and liquidation hunting.**
 
 <p align="center">
   <a href="https://zeitounli.github.io/Java-Trading-Backtester/landing.html">
-    <img src="https://raw.githubusercontent.com/zeitounli/Java-Trading-Backtester/main/thumbnail.png" alt="Java Trading Backtester" width="720">
+    <img src="https://raw.githubusercontent.com/zeitounli/Java-Trading-Backtester/main/thumbnail.png" alt="Global Super Trader v36.0" width="760">
   </a>
 </p>
 
-A from-scratch Java backtesting engine that helps traders test ideas before risking real capital.
+Global Super Trader is a from-scratch Java trading engine built to help traders test ideas before risking real capital. It combines classic technical strategies with modern AI-assisted market psychology and risk controls.
 
-**What it does**
-- Backtests Moving Average Crossover and RSI strategies on historical CSV data
-- Models realistic position sizing and 0.1% trading fees
-- Generates HTML reports and trade logs
-- Includes a live dashboard with real Binance BTC/USDT candles and a Fear & Greed market-psychology index
-- Ships with a bilingual landing page, blog, and project documentation
+### ✨ Core Features
+- 🧠 **Psychology Protection** — live Fear & Greed Index and an AI Psychology Twin to keep emotions out of trading decisions.
+- 🧬 **Genetic Optimization** — tests thousands of strategy combinations to find robust parameters.
+- ⚡ **Liquidation Hunter** — a simulated Hawkes-process model that studies liquidation cascades and microprice signals.
+- 📊 **Real Market Data** — live BTC price feeds and CoinGecko OHLC charting.
+- 🛡️ **Risk-First Design** — realistic fees, position sizing, stop-loss logic, and transparent simulation.
 
-<p>
-  <a href="https://zeitounli.github.io/Java-Trading-Backtester/index.html"><b>Live Dashboard</b></a> ·
-  <a href="https://zeitounli.github.io/Java-Trading-Backtester/landing.html"><b>Landing Page</b></a> ·
-  <a href="https://zeitounli.github.io/Java-Trading-Backtester/blog.html"><b>Blog</b></a> ·
-  <a href="https://github.com/zeitounli/Java-Trading-Backtester"><b>Source Code</b></a>
-</p>
+### 🔗 Explore the Project
+
+| Resource | Link |
+| --- | --- |
+| 🖥️ **Live Dashboard** | [Open Dashboard](https://zeitounli.github.io/Java-Trading-Backtester/index.html) |
+| 🌐 **Landing Page** | [Visit Landing Page](https://zeitounli.github.io/Java-Trading-Backtester/landing.html) |
+| 💻 **Source Code** | [View on GitHub](https://github.com/zeitounli/Java-Trading-Backtester) |
 
 ---
 
@@ -52,12 +61,20 @@ A from-scratch Java backtesting engine that helps traders test ideas before risk
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/CoinGecko%20API-8DC63F?style=for-the-badge" alt="CoinGecko API">
+</p>
+
+---
+
+## ❤️ Support
+
+A portion of the proceeds from this project goes to charity. The goal is to make financial education and responsible trading tools more accessible to young people.
+
+<p align="center">
+  <a href="https://github.com/zeitounli/Java-Trading-Backtester"><b>⭐ Star the project on GitHub</b></a>
 </p>
 
 ---
@@ -75,20 +92,11 @@ A from-scratch Java backtesting engine that helps traders test ideas before risk
 
 ---
 
-## 🧠 What I'm focused on
-
-- Building production-quality Java backends with clean architecture
-- Applying AI and market psychology to practical trading tools
-- Sharing what I learn through open-source code and technical writing
-- Contributing to open-source projects and collaborating with other developers
-
----
-
-## 📫 Let's connect
+## 📫 Let's Connect
 
 - **GitHub:** [@zeitounli](https://github.com/zeitounli)
 - **Blog:** [lordholiverse.blogfa.com](https://lordholiverse.blogfa.com/)
-- **Live project:** [Java Trading Backtester](https://zeitounli.github.io/Java-Trading-Backtester/landing.html)
+- **Project:** [Global Super Trader v36.0](https://github.com/zeitounli/Java-Trading-Backtester)
 
 <p align="center">
   <i>"The best way to predict the future is to invent it." — Alan Kay</i>
